@@ -1,0 +1,6 @@
+{
+  "name": "Mumbai Taxi Simulator 3D",
+  "description": "Open-world 3D Mumbai Taxi driving and career simulator featuring iconic Kaali Peeli taxis, connected Mumbai districts, dynamic traffic AI, monsoon weather, and GPS navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
